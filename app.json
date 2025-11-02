@@ -3,9 +3,9 @@
     "name": "gateShellApp",
     "slug": "gateShellApp",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "landscape",
     "icon": "./assets/images/icon.png",
-    "scheme": "gateshellapp",
+    "scheme": "gateshell",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
